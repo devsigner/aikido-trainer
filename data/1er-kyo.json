@@ -311,7 +311,7 @@
         ]
       },
       {
-        "name": "Diverses applications",
+        "name": "Diverses formes d'attaques",
         "order": 42,
         "techniques": [
           {
@@ -376,13 +376,7 @@
             "forms": [],
             "note": "À partir de la base de Kaïten nage",
             "video": null
-          }
-        ]
-      },
-      {
-        "name": "Divers saisies et frappes",
-        "order": 42,
-        "techniques": [
+          },
           {
             "name": "Koshi nage",
             "order": 42,
