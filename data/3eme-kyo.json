@@ -65,7 +65,7 @@
               "Ura"
             ],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=xPXdIpq-zXc"
           },
           {
             "name": "Nikkyo",
@@ -75,7 +75,7 @@
               "Ura"
             ],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=Hz2J2kM5hus"
           }
         ]
       },
@@ -106,14 +106,14 @@
               "Ura"
             ],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=aPrGOf0qDac"
           },
           {
             "name": "Kokyu nage",
             "order": 42,
             "forms": [],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=rpex8NlCwmk"
           },
           {
             "name": "Uchi kaïten nage",
@@ -123,7 +123,7 @@
               "Ura"
             ],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=pOLjrSaKR2s"
           }
         ]
       },
@@ -136,7 +136,7 @@
             "order": 9,
             "forms": [],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=_tfD4mmaqJ8"
           }
         ]
       }
@@ -247,7 +247,7 @@
         ]
       },
       {
-        "name": "Aï hammi katate dori",
+        "name": "Aï hanmi katate dori",
         "order": 1,
         "techniques": [
           {
@@ -595,7 +595,7 @@
             "order": 9,
             "forms": [],
             "note": "2 formes",
-            "video": null
+            "video": "https://www.youtube.com/watch?v=M_2nGeS5iSs"
           },
           {
             "name": "Ikkyo",
@@ -624,7 +624,7 @@
               "Omote (forme uchi)"
             ],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=Ov7c2t1MCG4"
           },
           {
             "name": "Kokyu nage",

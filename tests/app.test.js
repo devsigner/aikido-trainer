@@ -22,7 +22,7 @@ const DATA = {
         { name: "Kote gaeshi", order: 10, forms: [] },
       ] },
       { name: "Ryote dori", order: 3, techniques: [{ name: "nikkyo", order: 2, forms: [], isNew: true }, { name: "Sankyo", order: 3, forms: [] }] },
-      { name: "Aï hammi katate dori", order: 1, techniques: [{ name: "Sankyo", order: 3, forms: [] }] },
+      { name: "Aï hanmi katate dori", order: 1, techniques: [{ name: "Sankyo", order: 3, forms: [] }] },
     ],
     "Suwari waza": [],
   },
@@ -72,13 +72,13 @@ describe("logic", () => {
   });
 
   test("sorted by order then alphabetically; same technique ignoring case and accents", () => {
-    assert.deepEqual(listAttacks(DATA, "Tachi waza").map((attack) => attack.name), ["Aï hammi katate dori", "Katate dori", "Ryote dori"]);
+    assert.deepEqual(listAttacks(DATA, "Tachi waza").map((attack) => attack.name), ["Aï hanmi katate dori", "Katate dori", "Ryote dori"]);
     assert.deepEqual(listTechniques(DATA, "Tachi waza", "Ryote dori").map((technique) => technique.name), ["nikkyo", "Sankyo"]);
     assert.deepEqual(findSameTechnique(DATA, "Tachi waza", "Katate dori", "Nikkyo").map((other) => other.attack), ["Ryote dori"]);
   });
 
-  test("inheritance: counts 167 / 108 / 65 and 1st ⊇ 2nd ⊇ 3rd", () => {
-    assert.deepEqual(["1er-kyo", "2eme-kyo", "3eme-kyo"].map((grade) => countTechniques(resolveGrade(grade))), [167, 108, 65]);
+  test("inheritance: counts 196 / 111 / 65 and 1st ⊇ 2nd ⊇ 3rd", () => {
+    assert.deepEqual(["1er-kyo", "2eme-kyo", "3eme-kyo"].map((grade) => countTechniques(resolveGrade(grade))), [196, 111, 65]);
     const firstKyoKeys = new Set(keysOf(resolveGrade("1er-kyo")));
     for (const key of keysOf(resolveGrade("2eme-kyo"))) assert.ok(firstKyoKeys.has(key), key);
     assert.ok(keysOf(parentsOf("2eme-kyo")).length === 65);
@@ -134,7 +134,7 @@ describe("resolveGrade", () => {
   test("merges the parents then the grade", async () => {
     const grades = readJson("data/grades.json");
     const data = await resolveGradeFx(grades.find((grade) => grade.id === "2eme-kyo"), async (url) => readJson(url));
-    assert.equal(countTechniques(data), 108);
+    assert.equal(countTechniques(data), 111);
     assert.equal(data.waza["Tachi waza"].flatMap((attack) => attack.techniques).filter((technique) => technique.isNew).length > 0, true);
   });
 });
@@ -287,7 +287,7 @@ describe("program", () => {
 
   test("attacks of the waza, sorted", async () => {
     const { app } = await open();
-    assert.deepEqual(app.list(), ["Aï hammi katate dori", "Katate dori", "Ryote dori"]);
+    assert.deepEqual(app.list(), ["Aï hanmi katate dori", "Katate dori", "Ryote dori"]);
     assert.equal(app.model.program.current.waza, "Tachi waza");
   });
 
@@ -383,9 +383,9 @@ describe("program", () => {
 
 describe("URL and history", () => {
   test("parseHash / toHash: round trip, accents and spaces encoded", () => {
-    const model = { catalog: { id: "2eme-kyo" }, program: { current: { level: 3, waza: "Tachi waza", attack: "Aï hammi katate dori", technique: "Nikkyo" } } };
-    assert.equal(toHash(model), "#/2eme-kyo/program/Tachi%20waza/A%C3%AF%20hammi%20katate%20dori/Nikkyo");
-    assert.deepEqual(parseHash(toHash(model)), { grade: "2eme-kyo", program: { level: 3, waza: "Tachi waza", attack: "Aï hammi katate dori", technique: "Nikkyo" } });
+    const model = { catalog: { id: "2eme-kyo" }, program: { current: { level: 3, waza: "Tachi waza", attack: "Aï hanmi katate dori", technique: "Nikkyo" } } };
+    assert.equal(toHash(model), "#/2eme-kyo/program/Tachi%20waza/A%C3%AF%20hanmi%20katate%20dori/Nikkyo");
+    assert.deepEqual(parseHash(toHash(model)), { grade: "2eme-kyo", program: { level: 3, waza: "Tachi waza", attack: "Aï hanmi katate dori", technique: "Nikkyo" } });
     assert.equal(toHash({ catalog: { id: "2eme-kyo" }, program: { current: { level: 0 } } }), "#/2eme-kyo/program");
     assert.equal(parseHash("#/2eme-kyo/program").program.level, 0);
     assert.deepEqual(parseHash("#/2eme-kyo"), { grade: "2eme-kyo", program: null });
@@ -400,7 +400,7 @@ describe("URL and history", () => {
     app.click("Tachi waza");
     assert.equal(app.history.url, "#/1er-kyo/program/Tachi%20waza");
     app.click(app.list()[0]);
-    assert.match(app.history.url, /\/program\/Tachi%20waza\/A%C3%AF%20hammi%20katate%20dori$/);
+    assert.match(app.history.url, /\/program\/Tachi%20waza\/A%C3%AF%20hanmi%20katate%20dori$/);
     app.click("prog-back");
     app.click("prog-back");
     assert.equal(app.history.url, "#/1er-kyo/program");
@@ -621,7 +621,7 @@ describe("program buttons", () => {
 
   test("pager: disabled when the attack has a single technique", async () => {
     const app = await open();
-    app.click("Aï hammi katate dori");
+    app.click("Aï hanmi katate dori");
     app.click("Sankyo");
     assert.equal(app.byId("prog-prev").props.disabled, true);
     assert.equal(app.byId("prog-next").props.disabled, true);

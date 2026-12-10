@@ -54,8 +54,8 @@ describe("JSON data", () => {
     const kokyu = data.waza["Tachi waza"].find((attack) => attack.name === "Katate dori").techniques.find((technique) => technique.name === "Kokyu nage");
     assert.deepEqual(kokyu.forms, []);
     assert.equal(kokyu.note, "3 formes différentes");
-    const taiken = data.waza["Hanmi Handachi waza"].flatMap((attack) => attack.techniques).find((technique) => technique.name === "Taïken nage");
-    assert.deepEqual(taiken.forms, ["Uchi", "Soto"]);
+    const kaiten = data.waza["Hanmi Handachi waza"].flatMap((attack) => attack.techniques).find((technique) => technique.name === "Kaïten nage");
+    assert.deepEqual(kaiten.forms, ["Uchi", "Soto"]);
   });
 
   for (const grade of grades.filter((candidate) => candidate.includes)) {
@@ -91,7 +91,7 @@ describe("JSON data", () => {
 });
 
 describe("order key", () => {
-  const ATTACKS = ["Aï hammi katate dori", "Katate dori", "Ryote dori", "Katate ryote dori (ou morote dori)", "Kata dori", "Kata dori men uchi", "Ryo kata dori", "Muna dori", "Ushiro ryote dori", "Ushiro ryo hiji dori", "Ushiro ryo kata dori", "Ushiro eri dori", "Ushiro katate dori kubi shime", "Shomen uchi", "Yokomen uchi", "Chudan tsuki", "Jodan tsuki"];
+  const ATTACKS = ["Aï hanmi katate dori", "Katate dori", "Ryote dori", "Katate ryote dori (ou morote dori)", "Kata dori", "Kata dori men uchi", "Ryo kata dori", "Muna dori", "Ushiro ryote dori", "Ushiro ryo hiji dori", "Ushiro ryo kata dori", "Ushiro eri dori", "Ushiro katate dori kubi shime", "Shomen uchi", "Yokomen uchi", "Chudan tsuki", "Jodan tsuki"];
   for (const file of ["3eme-kyo", "2eme-kyo", "1er-kyo"]) {
     test(`${file}.json: attack order = position in the CLAUDE.md table, otherwise 42`, () => {
       for (const list of Object.values(readJson(`data/${file}.json`).waza))

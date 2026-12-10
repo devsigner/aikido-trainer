@@ -4,7 +4,7 @@
 
 // Hash of all the served files (see CLAUDE.md, `yarn bump`): renews the offline cache as soon as one of them changes.
 // The `?v=` of each file below is the hash of that file only.
-const VERSION = "37fe3333";
+const VERSION = "7be9cc2d";
 const CACHE = `aikido-trainer-${VERSION}`;
 
 const PRECACHE = [

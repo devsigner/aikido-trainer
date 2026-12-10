@@ -10,7 +10,7 @@
           {
             "name": "Yonkyo",
             "order": 4,
-            "forms": [],
+            "forms": ["Omote", "Ura"],
             "note": null,
             "video": "https://www.youtube.com/watch?v=YmfjwgbEG40"
           },
@@ -20,11 +20,18 @@
             "forms": [],
             "note": null,
             "video": null
+          },
+          {
+            "name": "Ude garami",
+            "order": 42,
+            "forms": [],
+            "note": "À partir de la base de Kaïten nage",
+            "video": "https://www.youtube.com/watch?v=BonMjaHqay4"
           }
         ]
       },
       {
-        "name": "Aï hammi katate dori",
+        "name": "Aï hanmi katate dori",
         "order": 1,
         "techniques": [
           {
@@ -53,6 +60,27 @@
             "forms": [],
             "note": null,
             "video": null
+          },
+          {
+            "name": "Uchi kaïten nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Koshi nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=CJf5PdOrwjE"
+          },
+          {
+            "name": "Jyu waza",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
           }
         ]
       },
@@ -69,11 +97,38 @@
             "video": "https://www.youtube.com/watch?v=zG51CPcfiRQ"
           },
           {
+            "name": "Koshi nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=THAjuIbpkcI"
+          },
+          {
             "name": "Ushiro kiri otoshi",
             "order": 42,
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=jZsUT02PjR8"
+          },
+          {
+            "name": "Jyu waza",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          }
+        ]
+      },
+      {
+        "name": "Ryo kata dori",
+        "order": 7,
+        "techniques": [
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=tyVhsUDQRxs"
           }
         ]
       },
@@ -87,6 +142,13 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=o-Lgertx9LE"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=_qwNAt2A4SQ"
           }
         ]
       },
@@ -107,6 +169,13 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=lwK2P2Qb0m4"
+          },
+          {
+            "name": "Jyu waza",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
           }
         ]
       },
@@ -127,6 +196,34 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=nR0irbbgHyw"
+          },
+          {
+            "name": "Hiji kime osae",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Ude garami",
+            "order": 42,
+            "forms": [],
+            "note": "À partir de la base de Kaïten nage",
+            "video": null
+          },
+          {
+            "name": "Koshi nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=Dmnxxf49cgE"
+          },
+          {
+            "name": "Sumi otoshi",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=BRSJf81_gek"
           }
         ]
       },
@@ -156,11 +253,18 @@
             "video": "https://www.youtube.com/watch?v=9B0FDMGLeiE"
           },
           {
-            "name": "Kaïten nage",
-            "order": 11,
+            "name": "Uchi kaïten nage",
+            "order": 42,
             "forms": [],
             "note": null,
-            "video": null
+            "video": "https://www.youtube.com/watch?v=vBahWH3pqTo"
+          },
+          {
+            "name": "Soto kaïten nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=cWTrTEv0FgQ"
           },
           {
             "name": "Ushiro kiri otoshi",
@@ -168,6 +272,13 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=z9sjt0duCA4"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": "plusieurs formes",
+            "video": "https://www.youtube.com/watch?v=AhdjO06_93o"
           }
         ]
       },
@@ -181,6 +292,27 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=RZnxmCDsKTk"
+          },
+          {
+            "name": "Ikkyo",
+            "order": 1,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=_NJZ4dGA0I8"
+          },
+          {
+            "name": "Sankyo",
+            "order": 3,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Kote gaeshi",
+            "order": 10,
+            "forms": [],
+            "note": null,
+            "video": null
           }
         ]
       },
@@ -243,6 +375,47 @@
         ]
       },
       {
+        "name": "Ushiro ryote dori",
+        "order": 9,
+        "techniques": [
+          {
+            "name": "Hiji kime osae",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Kaïten nage",
+            "order": 11,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Ude garami",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          },
+          {
+            "name": "Koshi nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=Hrx8EYUgV7w"
+          },
+          {
+            "name": "Jyu waza",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": null
+          }
+        ]
+      },
+      {
         "name": "Ushiro eri dori",
         "order": 12,
         "techniques": [
@@ -273,6 +446,33 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=UMYOuNIubKM"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=LNnMlLFfgaI"
+          }
+        ]
+      },
+      {
+        "name": "Ushiro ryo hiji dori",
+        "order": 10,
+        "techniques": [
+          {
+            "name": "Ikkyo",
+            "order": 1,
+            "forms": ["Omote", "Ura"],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=hT8DVcJCeGM"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=IOS2lCYihqY"
           }
         ]
       },
@@ -283,9 +483,23 @@
           {
             "name": "Ikkyo",
             "order": 1,
-            "forms": [],
+            "forms": ["Omote", "Ura"],
             "note": null,
             "video": "https://www.youtube.com/watch?v=tx7XCx60Cj0"
+          },
+          {
+            "name": "Koshi nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=8iBTJK6po4s"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=UUzWQGbWAn0"
           },
           {
             "name": "Irimi nage",

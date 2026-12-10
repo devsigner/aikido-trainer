@@ -37,7 +37,7 @@
         ]
       },
       {
-        "name": "Aï hammi katate dori",
+        "name": "Aï hanmi katate dori",
         "order": 1,
         "techniques": [
           {
@@ -162,6 +162,13 @@
             "forms": [],
             "note": null,
             "video": "https://www.youtube.com/watch?v=jsAifjOPCZI"
+          },
+          {
+            "name": "Kokyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=AhdjO06_93o"
           }
         ]
       },
@@ -169,6 +176,13 @@
         "name": "Ryo kata dori",
         "order": 7,
         "techniques": [
+          {
+            "name": "Ikkyo",
+            "order": 1,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=9PQrTfgLKmo"
+          },
           {
             "name": "Sokumen irimi nage",
             "order": 6,
@@ -297,6 +311,13 @@
             "forms": [],
             "note": null,
             "video": "https://youtu.be/-8Fikgbdnxc?is=ByA7cM_ocJjJkdv7"
+          },
+          {
+            "name": "Koyu nage",
+            "order": 42,
+            "forms": [],
+            "note": null,
+            "video": "https://www.youtube.com/watch?v=w9X7laxFMUI"
           }
         ]
       },
@@ -448,8 +469,8 @@
         "order": 2,
         "techniques": [
           {
-            "name": "Taïken nage",
-            "order": 42,
+            "name": "Kaïten nage",
+            "order": 11,
             "forms": [
               "Uchi",
               "Soto"

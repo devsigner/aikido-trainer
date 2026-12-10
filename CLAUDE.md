@@ -27,7 +27,7 @@ Each technique in the JSON files (`data/*.json`, including the overrides in `1er
 | 8     | Ude kime nage                         |
 | 9     | Irimi nage                            |
 | 10    | Kote gaeshi                           |
-| 11    | Kaiten nage                           |
+| 11    | Kaïten nage                           |
 | 42    | all others (default value)            |
 
 Rules:
@@ -40,7 +40,7 @@ Each attack in the JSON files also has an `order` key (integer), which sorts the
 
 | order | Attack                                |
 |-------|---------------------------------------|
-| 1     | Aï hammi katate dori                  |
+| 1     | Aï hanmi katate dori                  |
 | 2     | Katate dori                           |
 | 3     | Ryote dori                            |
 | 4     | Katate ryote dori (ou morote dori)    |
@@ -178,7 +178,7 @@ One file per grade:
   "waza": {
     "Tachi waza": [
       {
-        "name": "Aï hammi katate dori",
+        "name": "Aï hanmi katate dori",
         "techniques": [
           {
             "name": "Nikkyo",

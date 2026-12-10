@@ -29,7 +29,7 @@ Chaque tirage affiche une carte complète :
 | Élément                | Exemple              |
 |------------------------|----------------------|
 | Waza                   | TACHI WAZA           |
-| Attaque                | Aï hammi katate dori |
+| Attaque                | Aï hanmi katate dori |
 | Technique              | **Nikkyo**           |
 | Forme (si elle existe) | Ura                  |
 | Marqueur               | 🆕                   |
